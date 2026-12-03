@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0B0D0F" />
+  <title>Fit Buddy — Home Workout & Personal Fitness Coach</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <div class="app-viewport">
+    <!-- Toast Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Main Scrollable App Views -->
+    <main class="app-main" id="app-main">
+      <!-- HOME VIEW -->
+      <section id="view-home" class="view-section active"></section>
+
+      <!-- WORKOUTS VIEW -->
+      <section id="view-workouts" class="view-section"></section>
+
+      <!-- PROGRESS VIEW -->
+      <section id="view-progress" class="view-section"></section>
+
+      <!-- PROFILE / SETTINGS VIEW -->
+      <section id="view-profile" class="view-section"></section>
+    </main>
+
+    <!-- Fixed Glassmorphic Bottom Navigation -->
+    <nav class="bottom-nav" aria-label="Primary Navigation">
+      <button class="nav-item active" data-tab="home" onclick="FitApp.switchTab('home')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/>
+        </svg>
+        <span>Home</span>
+      </button>
+      <button class="nav-item" data-tab="workouts" onclick="FitApp.switchTab('workouts')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+        </svg>
+        <span>Workouts</span>
+      </button>
+      <button class="nav-item" data-tab="progress" onclick="FitApp.switchTab('progress')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 3v18h18"/><path d="M7 15l4-4 4 3 5-6"/>
+        </svg>
+        <span>Progress</span>
+      </button>
+      <button class="nav-item" data-tab="profile" onclick="FitApp.switchTab('profile')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+        </svg>
+        <span>Profile</span>
+      </button>
+    </nav>
+
+    <!-- Onboarding Overlay -->
+    <div id="onboarding-overlay" class="onboarding-overlay hidden"></div>
+
+    <!-- Full-Screen Guided Workout Player Overlay -->
+    <div id="player-overlay" class="player-overlay hidden"></div>
+
+    <!-- Bottom Sheet Modal Backdrop -->
+    <div id="modal-backdrop" class="modal-backdrop hidden" onclick="if(event.target===this) FitApp.closeModal()">
+      <div class="bottom-sheet" id="modal-sheet"></div>
+    </div>
+  </div>
+
+  <script src="js/exercises.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

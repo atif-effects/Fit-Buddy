@@ -1,0 +1,17 @@
+{
+  "name": "Fit Buddy — Home Workout & Fitness Coach",
+  "short_name": "Fit Buddy",
+  "description": "Offline-first mobile fitness and home workout coach with guided routines, animated form SVGs, voice coach, and progress tracking.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0B0D0F",
+  "theme_color": "#0B0D0F",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='42' fill='%230B0D0F'/%3E%3Crect x='24' y='24' width='144' height='144' rx='32' fill='%23C8F705'/%3E%3Cpath d='M62 126V66h56v18H82v10h30v17H82v15H62z' fill='%230B0D0F'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}

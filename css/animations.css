@@ -1,0 +1,130 @@
+/* ==========================================================================
+   Fit Buddy — 60fps Butter-Smooth Animations & SVG Exercise Motion Loops
+   ========================================================================== */
+
+@keyframes viewEnter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes sheetUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 40px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -14px, 0) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 18px rgba(200, 247, 5, 0.25); }
+  50% { box-shadow: 0 0 32px rgba(200, 247, 5, 0.5); }
+}
+
+.pulse-accent {
+  animation: pulseGlow 2.4s ease-in-out infinite;
+}
+
+/* Staggered card entrance */
+.stagger-item {
+  animation: viewEnter 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.stagger-item:nth-child(1) { animation-delay: 0.03s; }
+.stagger-item:nth-child(2) { animation-delay: 0.06s; }
+.stagger-item:nth-child(3) { animation-delay: 0.09s; }
+.stagger-item:nth-child(4) { animation-delay: 0.12s; }
+.stagger-item:nth-child(5) { animation-delay: 0.15s; }
+.stagger-item:nth-child(6) { animation-delay: 0.18s; }
+
+/* ==========================================================================
+   SVG Athletic Figure Motion Loops (2-State / Keyframe CSS Animations)
+   ========================================================================== */
+.ex-svg-bob {
+  animation: exBob 1.3s ease-in-out infinite alternate;
+  transform-origin: center bottom;
+}
+@keyframes exBob {
+  0% { transform: translate3d(0, 0, 0) scaleY(1); }
+  100% { transform: translate3d(0, -8px, 0) scaleY(1.03); }
+}
+
+.ex-svg-pushup {
+  animation: exPushup 1.5s ease-in-out infinite alternate;
+  transform-origin: 85% 78%;
+}
+@keyframes exPushup {
+  0% { transform: rotate(0deg) translate3d(0, 0, 0); }
+  100% { transform: rotate(-10deg) translate3d(0, 8px, 0); }
+}
+
+.ex-svg-squat {
+  animation: exSquat 1.5s ease-in-out infinite alternate;
+  transform-origin: center bottom;
+}
+@keyframes exSquat {
+  0% { transform: translate3d(0, 0, 0) scaleY(1); }
+  100% { transform: translate3d(0, 14px, 0) scaleY(0.86); }
+}
+
+.ex-svg-crunch {
+  animation: exCrunch 1.4s ease-in-out infinite alternate;
+  transform-origin: 50% 75%;
+}
+@keyframes exCrunch {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(18deg); }
+}
+
+.ex-svg-jack-arms {
+  animation: exJackArms 0.85s ease-in-out infinite alternate;
+  transform-origin: 100px 66px;
+}
+@keyframes exJackArms {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(-32deg); }
+}
+
+.ex-svg-plank-pulse {
+  animation: exPlankPulse 2s ease-in-out infinite alternate;
+}
+@keyframes exPlankPulse {
+  0% { opacity: 0.85; transform: translate3d(0, 0, 0); }
+  100% { opacity: 1; transform: translate3d(0, -2px, 0); }
+}
+
+.ex-svg-kick {
+  animation: exKick 0.9s ease-in-out infinite alternate;
+  transform-origin: 100px 108px;
+}
+@keyframes exKick {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(-22deg); }
+}
+
+.ex-svg-stretch {
+  animation: exStretch 2.2s ease-in-out infinite alternate;
+  transform-origin: 50% 80%;
+}
+@keyframes exStretch {
+  0% { transform: scale(1) rotate(0deg); }
+  100% { transform: scale(1.03) rotate(4deg); }
+}
